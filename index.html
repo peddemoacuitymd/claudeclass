@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AcuityMD | Platform</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Cursor glow effect -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-acuity">Acuity</span><span class="logo-md">MD</span>
+      </a>
+      <div class="nav-links">
+        <a href="#platform" class="nav-link">Platform</a>
+        <a href="#flywheel" class="nav-link">Solutions</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#data" class="nav-link">Resources</a>
+        <a href="#" class="nav-link">Company</a>
+      </div>
+      <div class="nav-actions">
+        <a href="#" class="nav-login">Login</a>
+        <a href="#" class="btn btn-primary btn-nav">Request a demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge scroll-reveal">
+        <span class="badge-dot"></span>
+        MedTech Intelligence Platform
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line scroll-reveal" style="--delay: 0.1s">A platform with</span>
+        <span class="title-line title-gradient scroll-reveal" style="--delay: 0.2s">unrivaled insights</span>
+      </h1>
+      <p class="hero-description scroll-reveal" style="--delay: 0.3s">
+        AcuityMD combines precise data, AI-powered insights, and intuitive workflows
+        to help MedTech teams move faster and win more.
+      </p>
+      <div class="hero-cta scroll-reveal" style="--delay: 0.4s">
+        <a href="#" class="btn btn-primary btn-large">
+          Request a demo
+          <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#flywheel" class="btn btn-ghost btn-large">
+          Explore platform
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M8 3V13M8 13L13 8M8 13L3 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+      <div class="hero-stats scroll-reveal" style="--delay: 0.5s">
+        <div class="stat-item">
+          <span class="stat-number" data-target="325">0</span><span class="stat-suffix">M+</span>
+          <span class="stat-label">Patient records</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Data partners</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="6">0</span>
+          <span class="stat-label">Powerful modules</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flywheel Section -->
+  <section class="flywheel-section" id="flywheel">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Solutions</span>
+        <h2 class="section-title">The MedTech commercial <span class="text-gradient">flywheel</span></h2>
+        <p class="section-description">
+          AcuityMD's modules work together to power the commercial flywheel — connecting the
+          end-to-end commercial process from defining growth to measuring outcomes.
+        </p>
+      </div>
+
+      <!-- Animated flywheel graphic -->
+      <div class="flywheel-visual scroll-reveal" style="--delay: 0.2s">
+        <div class="flywheel-ring" id="flywheelRing">
+          <div class="flywheel-center">
+            <div class="flywheel-center-text">Commercial<br>Flywheel</div>
+          </div>
+          <div class="flywheel-orbit-item" style="--i: 0"><span>Define</span></div>
+          <div class="flywheel-orbit-item" style="--i: 1"><span>Prioritize</span></div>
+          <div class="flywheel-orbit-item" style="--i: 2"><span>Execute</span></div>
+          <div class="flywheel-orbit-item" style="--i: 3"><span>Measure</span></div>
+          <div class="flywheel-orbit-item" style="--i: 4"><span>Learn</span></div>
+          <div class="flywheel-orbit-item" style="--i: 5"><span>Optimize</span></div>
+        </div>
+      </div>
+
+      <div class="modules-grid">
+        <div class="module-card scroll-reveal" style="--delay: 0.1s" data-module="pipeline">
+          <div class="module-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="4" y="8" width="8" height="32" rx="2" fill="currentColor" opacity="0.3"/>
+              <rect x="16" y="16" width="8" height="24" rx="2" fill="currentColor" opacity="0.5"/>
+              <rect x="28" y="4" width="8" height="36" rx="2" fill="currentColor" opacity="0.7"/>
+              <rect x="40" y="12" width="4" height="28" rx="2" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="module-title">Pipeline</h3>
+          <p class="module-description">Track and manage opportunities across your entire commercial pipeline with real-time visibility.</p>
+          <div class="module-hover-line"></div>
+        </div>
+
+        <div class="module-card scroll-reveal" style="--delay: 0.2s" data-module="targeting">
+          <div class="module-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+              <circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+              <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2" opacity="0.7"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="module-title">Targeting</h3>
+          <p class="module-description">Find, qualify, and act on high-value opportunities with AI-powered precision targeting.</p>
+          <div class="module-hover-line"></div>
+        </div>
+
+        <div class="module-card scroll-reveal" style="--delay: 0.3s" data-module="territories">
+          <div class="module-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M4 12L24 4L44 12V36L24 44L4 36V12Z" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+              <path d="M24 4V44" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+              <path d="M4 12L44 36" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+              <path d="M44 12L4 36" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+              <circle cx="24" cy="24" r="4" fill="currentColor" opacity="0.7"/>
+            </svg>
+          </div>
+          <h3 class="module-title">Territories</h3>
+          <p class="module-description">Assign, manage, and compare territories to optimize coverage and maximize sales potential.</p>
+          <div class="module-hover-line"></div>
+        </div>
+
+        <div class="module-card scroll-reveal" style="--delay: 0.4s" data-module="markets">
+          <div class="module-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M4 40L14 28L22 34L32 18L44 8" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="14" cy="28" r="3" fill="currentColor" opacity="0.5"/>
+              <circle cx="22" cy="34" r="3" fill="currentColor" opacity="0.5"/>
+              <circle cx="32" cy="18" r="3" fill="currentColor" opacity="0.7"/>
+              <circle cx="44" cy="8" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="module-title">Markets</h3>
+          <p class="module-description">Size and segment markets with comprehensive data to uncover your total addressable opportunity.</p>
+          <div class="module-hover-line"></div>
+        </div>
+
+        <div class="module-card scroll-reveal" style="--delay: 0.5s" data-module="care-journeys">
+          <div class="module-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 4C13 4 4 13 4 24C4 35 13 44 24 44" stroke="currentColor" stroke-width="2" opacity="0.3" stroke-dasharray="4 4"/>
+              <path d="M24 4C35 4 44 13 44 24C44 35 35 44 24 44" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+              <path d="M16 24L22 30L34 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="module-title">Care Journeys</h3>
+          <p class="module-description">Identify the right patients and understand care pathways to win more business.</p>
+          <div class="module-hover-line"></div>
+        </div>
+
+        <div class="module-card scroll-reveal" style="--delay: 0.6s" data-module="contracts">
+          <div class="module-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="8" y="4" width="32" height="40" rx="4" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+              <line x1="14" y1="14" x2="34" y2="14" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+              <line x1="14" y1="22" x2="34" y2="22" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+              <line x1="14" y1="30" x2="28" y2="30" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+              <path d="M28 36L32 40L40 32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="module-title">Contracts</h3>
+          <p class="module-description">Manage contract lifecycles with complete visibility into pricing, compliance, and renewals.</p>
+          <div class="module-hover-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data Section -->
+  <section class="data-section" id="data">
+    <div class="floating-particles" id="dataParticles"></div>
+    <div class="container">
+      <div class="data-grid">
+        <div class="data-content">
+          <span class="section-tag scroll-reveal">Data</span>
+          <h2 class="section-title scroll-reveal" style="--delay: 0.1s">
+            Relevant, current,<br><span class="text-gradient">accurate data</span>
+          </h2>
+          <p class="section-description scroll-reveal" style="--delay: 0.2s">
+            Traditional vendors offer limited, static market views. AcuityMD partners directly
+            with CMS and medical claims aggregators, harmonizing data from 325 million patients
+            across all payor claims — refreshed frequently alongside dozens of other data partners.
+          </p>
+          <div class="data-questions scroll-reveal" style="--delay: 0.3s">
+            <div class="question-item">
+              <div class="question-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M8 4L14 10L8 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span>Which HCPs should we target for a product launch?</span>
+            </div>
+            <div class="question-item">
+              <div class="question-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M8 4L14 10L8 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span>How penetrated are we in this Hospital, ASC, or IDN?</span>
+            </div>
+            <div class="question-item">
+              <div class="question-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M8 4L14 10L8 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span>Which HCP targets do my product users already know?</span>
+            </div>
+          </div>
+        </div>
+        <div class="data-visual scroll-reveal" style="--delay: 0.2s">
+          <div class="data-network" id="dataNetwork">
+            <canvas id="networkCanvas"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intelligence Section -->
+  <section class="intelligence-section" id="intelligence">
+    <div class="container">
+      <div class="intel-grid">
+        <div class="intel-visual scroll-reveal">
+          <div class="intel-dashboard">
+            <div class="dashboard-bar">
+              <div class="dashboard-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="dashboard-title">AcuityMD Intelligence</span>
+            </div>
+            <div class="dashboard-content">
+              <div class="dashboard-chart">
+                <div class="chart-bar" style="--height: 40%; --delay: 0.1s"></div>
+                <div class="chart-bar" style="--height: 65%; --delay: 0.2s"></div>
+                <div class="chart-bar" style="--height: 45%; --delay: 0.3s"></div>
+                <div class="chart-bar" style="--height: 80%; --delay: 0.4s"></div>
+                <div class="chart-bar" style="--height: 55%; --delay: 0.5s"></div>
+                <div class="chart-bar" style="--height: 90%; --delay: 0.6s"></div>
+                <div class="chart-bar" style="--height: 70%; --delay: 0.7s"></div>
+                <div class="chart-bar" style="--height: 95%; --delay: 0.8s"></div>
+              </div>
+              <div class="dashboard-metrics">
+                <div class="metric-card">
+                  <span class="metric-label">Territory Growth</span>
+                  <span class="metric-value">+24.8%</span>
+                  <div class="metric-bar"><div class="metric-fill" style="--width: 75%"></div></div>
+                </div>
+                <div class="metric-card">
+                  <span class="metric-label">Pipeline Value</span>
+                  <span class="metric-value">$4.2M</span>
+                  <div class="metric-bar"><div class="metric-fill" style="--width: 62%"></div></div>
+                </div>
+                <div class="metric-card">
+                  <span class="metric-label">Win Rate</span>
+                  <span class="metric-value">68.3%</span>
+                  <div class="metric-bar"><div class="metric-fill" style="--width: 68%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="intel-content">
+          <span class="section-tag scroll-reveal">Intelligence</span>
+          <h2 class="section-title scroll-reveal" style="--delay: 0.1s">
+            The latest<br><span class="text-gradient">intelligence</span>
+          </h2>
+          <p class="section-description scroll-reveal" style="--delay: 0.2s">
+            Connect AcuityMD to your operational data — territory alignments, product pricing,
+            sales history — to uncover underpenetrated accounts, territory whitespace, and
+            product expansion opportunities. Data updates automatically to keep you ahead.
+          </p>
+          <div class="intel-features scroll-reveal" style="--delay: 0.3s">
+            <div class="intel-feature">
+              <div class="intel-feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Real-time sync</h4>
+                <p>Automatically refreshed data keeps your team current</p>
+              </div>
+            </div>
+            <div class="intel-feature">
+              <div class="intel-feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                  <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Always current</h4>
+                <p>Never work with outdated information again</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Features</span>
+        <h2 class="section-title">Built for <span class="text-gradient">MedTech teams</span></h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card feature-large scroll-reveal" style="--delay: 0.1s">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5" opacity="0.2"/>
+              <circle cx="24" cy="12" r="4" fill="currentColor" opacity="0.7"/>
+              <circle cx="12" cy="32" r="4" fill="currentColor" opacity="0.5"/>
+              <circle cx="36" cy="32" r="4" fill="currentColor" opacity="0.5"/>
+              <line x1="24" y1="16" x2="14" y2="29" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+              <line x1="24" y1="16" x2="34" y2="29" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+              <line x1="16" y1="32" x2="32" y2="32" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+            </svg>
+          </div>
+          <h3>Comprehensive, smart data</h3>
+          <p>Turns disjointed data into intuitive workflows — powered by 325M+ patient records that update automatically.</p>
+          <div class="feature-visual">
+            <div class="data-flow">
+              <div class="data-node" style="--x: 10%; --y: 20%"></div>
+              <div class="data-node" style="--x: 30%; --y: 60%"></div>
+              <div class="data-node" style="--x: 50%; --y: 30%"></div>
+              <div class="data-node" style="--x: 70%; --y: 70%"></div>
+              <div class="data-node" style="--x: 90%; --y: 40%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-card scroll-reveal" style="--delay: 0.2s">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="12" y="4" width="24" height="40" rx="6" stroke="currentColor" stroke-width="2"/>
+              <circle cx="24" cy="38" r="2" fill="currentColor" opacity="0.5"/>
+              <rect x="16" y="10" width="16" height="20" rx="2" fill="currentColor" opacity="0.15"/>
+            </svg>
+          </div>
+          <h3>Mobile app</h3>
+          <p>Information on the go — includes opportunity heatmaps for nearby surgeons and facilities.</p>
+        </div>
+
+        <div class="feature-card scroll-reveal" style="--delay: 0.3s">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none">
+              <circle cx="16" cy="20" r="8" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+              <circle cx="32" cy="20" r="8" stroke="currentColor" stroke-width="2" opacity="0.7"/>
+              <circle cx="24" cy="32" r="8" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Collaboration tools</h3>
+          <p>See activity on key accounts, track territory changes, and tag colleagues in notes.</p>
+        </div>
+
+        <div class="feature-card scroll-reveal" style="--delay: 0.4s">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="4" y="14" width="16" height="16" rx="3" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+              <rect x="28" y="14" width="16" height="16" rx="3" stroke="currentColor" stroke-width="2" opacity="0.7"/>
+              <path d="M20 22H28" stroke="currentColor" stroke-width="2" stroke-dasharray="2 2"/>
+              <rect x="16" y="34" width="16" height="10" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M24 30V34" stroke="currentColor" stroke-width="2" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+          <h3>Integrations</h3>
+          <p>Full view of sales, customer, and market data — integrates with CRM, ERP, and more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="testimonial-section" id="testimonial">
+    <div class="container">
+      <div class="testimonial-card scroll-reveal">
+        <div class="testimonial-quote-mark">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <path d="M14 28C14 24 16 20 22 16L20 14C12 18 8 24 8 32C8 36 10 40 16 40C20 40 22 38 22 34C22 30 20 28 14 28Z" fill="currentColor" opacity="0.3"/>
+            <path d="M34 28C34 24 36 20 42 16L40 14C32 18 28 24 28 32C28 36 30 40 36 40C40 40 42 38 42 34C42 30 40 28 34 28Z" fill="currentColor" opacity="0.3"/>
+          </svg>
+        </div>
+        <blockquote class="testimonial-text">
+          With AcuityMD, we found new business that we never knew existed. Every time we're
+          launching a product or buying an asset, we now use AcuityMD.
+        </blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">TD</div>
+          <div class="author-info">
+            <span class="author-name">Todd Dieckhoner</span>
+            <span class="author-role">VP & GM, US Region — Becton, Dickinson and Company</span>
+          </div>
+          <div class="author-logo">
+            <span class="bd-logo">BD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg-elements">
+      <div class="cta-orb cta-orb-1"></div>
+      <div class="cta-orb cta-orb-2"></div>
+      <div class="cta-orb cta-orb-3"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content scroll-reveal">
+        <h2 class="cta-title">Ready to transform your<br><span class="text-gradient">commercial strategy?</span></h2>
+        <p class="cta-description">See how AcuityMD can help your team move faster and win more.</p>
+        <a href="#" class="btn btn-primary btn-large">
+          Request a demo
+          <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-acuity">Acuity</span><span class="logo-md">MD</span>
+          </a>
+          <p class="footer-tagline">The MedTech intelligence platform.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#">Care Journeys</a>
+          <a href="#">Contracts</a>
+          <a href="#">Targeting</a>
+          <a href="#">Pipeline</a>
+          <a href="#">Markets</a>
+          <a href="#">Territories</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Blog</a>
+          <a href="#">Case Studies</a>
+          <a href="#">Flywheel</a>
+          <a href="#">Webinars</a>
+          <a href="#">In the News</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+          <a href="#">Press Releases</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AcuityMD, Inc. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">CCPA Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
